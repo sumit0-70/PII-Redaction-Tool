@@ -1,0 +1,22 @@
+[
+  {"start": 41, "end": 63, "entity_type": "PERSON"},
+  {"start": 95, "end": 106, "entity_type": "DATE_TIME"},
+  {"start": 108, "end": 112, "entity_type": "DATE_TIME"},
+  {"start": 143, "end": 156, "entity_type": "PERSON"},
+  {"start": 158, "end": 162, "entity_type": "DATE_TIME"},
+  {"start": 168, "end": 184, "entity_type": "PERSON"},
+  {"start": 271, "end": 282, "entity_type": "PERSON"},
+  {"start": 309, "end": 335, "entity_type": "PERSON"},
+  {"start": 367, "end": 383, "entity_type": "PERSON"},
+  {"start": 480, "end": 489, "entity_type": "DATE_TIME"},
+  {"start": 497, "end": 514, "entity_type": "PERSON"},
+  {"start": 546, "end": 563, "entity_type": "DATE_TIME"},
+  {"start": 594, "end": 607, "entity_type": "PERSON"},
+  {"start": 609, "end": 613, "entity_type": "DATE_TIME"},
+  {"start": 619, "end": 635, "entity_type": "PERSON"},
+  {"start": 663, "end": 674, "entity_type": "PERSON"},
+  {"start": 707, "end": 739, "entity_type": "PERSON"},
+  {"start": 777, "end": 790, "entity_type": "PERSON"},
+  {"start": 792, "end": 796, "entity_type": "DATE_TIME"},
+  {"start": 847, "end": 860, "entity_type": "DATE_TIME"}
+]
